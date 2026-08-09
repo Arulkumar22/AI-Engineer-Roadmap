@@ -50,3 +50,6 @@ Git & GitHub — In Progress
 
 Become job-ready as an AI Engineer by building
 practical AI applications and projects.
+## 📈 Progress
+
+Currently learning Git and GitHub practically.
